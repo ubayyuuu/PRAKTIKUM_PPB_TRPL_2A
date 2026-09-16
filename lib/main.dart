@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 
+import 'modul_02/academic_dashboard_screen.dart';
+
 void main() {
-  runApp(const PoliwangiProfileApp());
+  runApp(const AcademicDashboardScreen());
 }
 
 class PoliwangiProfileApp extends StatelessWidget {
